@@ -1,0 +1,304 @@
+%------------------------------------------------------------------------------
+%------------------------------------------------------------------------------
+%------------------------------------------------------------------------------
+% Resume in Latex
+% Author : Shubham Mazumder (adapted for Devendra Saxena)
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------------------------------------------------------------
+%------------------------------------------------------------------------------
+%------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{soul}
+\input{glyphtounicode}
+\usepackage[margin=0.5in]{geometry}
+
+%----------FONT OPTIONS----------
+% Sans-serif Fonts
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault,light]{inter}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage{roboto}
+% \usepackage[sfdefault,medium]{InriaSans}
+\usepackage[default]{sourcesanspro}
+
+% Serif Fonts
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+% -------------------------------------
+%----------PAGE SETUP------------------
+% -------------------------------------
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+% \addtolength{\oddsidemargin}{0.5pt}
+% \addtolength{\evensidemargin}{0.5pt}
+% \addtolength{\textwidth}{0.9in}
+% \addtolength{\topmargin}{-0.6in}
+% \addtolength{\textheight}{1.6in}
+% \addtolength{\oddsidemargin}{-.875in}
+% \addtolength{\evensidemargin}{-.875in}
+% \addtolength{\textwidth}{1.75in}
+% \addtolength{\topmargin}{-.875in}
+% \addtolength{\textheight}{1.75in}
+
+% URL style
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-3pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% ----------- Definitions -----------------------
+\def\spaceforrole{ }
+
+\definecolor{lightyellow}{cmyk}{0.00, 0.05, 0.20, 0.00} % Highlights
+\sethlcolor{lightyellow} % Highlights
+
+%--------------- Custom commands -----------------------
+\newcommand{\sectionspace}{
+\vspace{-15pt}
+}
+
+\newcommand{\subheadingtitlevspace}{
+\vspace{-2pt}
+}
+
+% Resume Item
+\newcommand{\resumeItem}[1]{
+  \item{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% Titles
+\newcommand{\titleItem}[1]{
+  % \textsl{\textbf{#1}}
+  \textbf{#1}
+}
+
+% Highlighting
+\newcommand{\highlight}[1]{
+  \textsl{\textbf{#1}}
+  % \hl{\textsl{\textbf{#1}}}
+  % \textbf{#1}
+  % \textsl{\hl{#1}}
+}
+
+% Resume Subheading
+\newcommand{\resumeSubheading}[4]{
+  \item
+     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}l@{}l}
+      {#1} & \titleItem{#3} {#2} & \textit{#4}\\
+    \end{tabular*}\vspace{-6.5pt}
+}
+
+% \newcommand{\resumeSubheading}[4]{
+% \item
+% \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+% \textbf{#1} & #2 \\
+% \textit{#3} & \textit{#4} \\
+% \end{tabular*}\vspace{-8pt}
+% }
+
+% Resume Sub-sub heading
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{#1} & \textit{#2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+% Resume Project Heading
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & \textit{ #2} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+%Resume Subheading List
+\newcommand{\resumeSubHeadingListStart}{\subheadingtitlevspace\begin{itemize}[leftmargin=0.15in, label={}]}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+%Resume Item List
+\newcommand{\resumeItemListStart}{
+% \vspace{-1pt}
+\begin{itemize}}
+
+\newcommand{\resumeItemListEnd}{
+% \vspace{-6pt}
+\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%-------------------------------------------------------
+
+\begin{document}
+
+% -------------------------------------
+%----------HEADING---------------------
+% -------------------------------------
+\begin{flushleft}
+\begin{center}
+   
+    \textbf{\large Devendra Saxena} \\
+    \href{https://www.linkedin.com/in/devendra-saxena-b07262241/}{{\textit{@linkedin}}} $|$
+    \href{https://github.com/damansaxena02}{{\textit{@github}}} $|$
+    \href{mailto:damansaxena09@gmail.com}{{\textit{damansaxena09@gmail.com}}} $|$
+    \href{tel: 9516788315}{{\textit{9516788315}}}
+    \vspace{-8pt}
+\end{center}
+\end{flushleft}
+
+% -------------------------------------
+%---------- PROFESSIONAL SUMMARY ------
+% -------------------------------------
+\section{Professional Summary}
+
+\vspace{-2pt}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+    {\item{
+    {Full Stack Developer with 1+ year of hands-on experience building scalable \textbf{MERN} applications, robust backend services, and intuitive user interfaces. Proficient in \textbf{JavaScript}, \textbf{ReactJS}, \textbf{NodeJS}, \textbf{Express}, and \textbf{MongoDB}, with a focus on agile development, API integration, and performance optimization. Passionate about delivering efficient solutions, collaborating in team environments, and creating responsive web experiences that drive user engagement. Certified in Generative AI and Prompt Engineering, leveraging cutting-edge tools to innovate in software development practices.} \\
+    }}
+\end{itemize}
+
+ \sectionspace
+
+% -------------------------------------
+%----------HEADING---------------------
+% -------------------------------------
+\section{Technical Skills}
+
+\subheadingtitlevspace
+
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    {\item{
+     \titleItem{Programming Languages}{: HTML5, CSS3, JavaScript, TypeScript} \\
+     \titleItem{Libraries And Framework}{: ReactJS, Redux, NodeJS, ExpressJS, RestAPIs, TailwindCSS, Bootstrap, MaterialUI, ChartJS} \\
+     \titleItem{Database}{: MongoDB, MySQL} \\
+     \titleItem{Environment}{: VSCode, Jira, Figma, Github} \\
+     \titleItem{Soft Skills}{: Team Collaboration, Problem-Solving}
+    }}
+ \end{itemize}
+
+\sectionspace
+   
+% -------------------------------------
+%----------EXPERIENCE------------------
+% -------------------------------------
+\section{Experience}
+
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+    {\titleItem{{Full Stack Developer}} $|$ \emph{Shivomic Techlabs}}{Dec 2024 -- Present}
+\resumeItemListStart
+    \resumeItem{Developed end-to-end MERN stack applications for client projects, converting UI/UX designs from Figma into dynamic \textbf{ReactJS} components and integrating with secure backend APIs.}
+    \resumeItem{Designed and implemented RESTful APIs using \textbf{Node.js} and \textbf{Express.js}, handling user authentication with JWT, data validation, and efficient CRUD operations for optimal performance.}
+    \resumeItem{Collaborated in agile sprints to deliver features like real-time dashboards and user workflows, optimizing code for scalability and reducing load times by \textbf{20\%} through bundling and caching techniques.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% -------------------------------------
+%----------EDUCATION-------------------
+% -------------------------------------
+% \section{Education}
+% \resumeSubHeadingListStart
+% \resumeSubheading
+% {University of Utah}{Salt Lake City, UT}
+% {MS in Computer Science | GPA: 3.86}{January 2021 -- December 2023}
+% \resumeSubheading
+% {SRM University}{Chennai, TN, India}
+% {Bachelor of Technology in Computer Science and Engineering | GPA: 3.4}{August 2012 -- May 2016}
+% \resumeSubHeadingListEnd
+% \vspace{-12pt}
+
+ \section{Projects}
+
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+    {\titleItem{\href{https://github.com/damansaxena02/Next-Generation-AI-Creator-System}{Next-Generation AI Creator System}} $|$ \emph{ReactJS, NodeJS, ExpressJS, MongoDB, GeminiAI API}}{Nov - Dec 2025}
+    \resumeItemListStart
+        \resumeItem{Built an AI-driven content generation platform using MERN stack and GeminiAI API, allowing users to create dynamic web content from text prompts with real-time previews.}
+        \resumeItem{Implemented user authentication, prompt history storage in MongoDB, and responsive UI components, enhancing developer productivity for rapid prototyping.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\titleItem{\href{https://github.com/damansaxena02/trading-dash-app}{Trading Dash App}} $|$ \emph{ReactJS, NodeJS, MongoDB, ChartJS, WebSockets}}{May - June 2025}
+    \resumeItemListStart
+        \resumeItem{Developed a real-time stock trading dashboard with live data feeds via WebSockets, interactive charts using ChartJS, and portfolio tracking features.}
+        \resumeItem{Integrated backend APIs for secure transaction simulations and user analytics, utilizing MongoDB for data persistence and ensuring low-latency updates.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\titleItem{\href{https://github.com/damansaxena02/uber-A-real-time-ride-booking-app}{Uber: A Real-Time Ride Booking App}} $|$ \emph{ReactJS, NodeJS, ExpressJS, MongoDB, Socket.io}}{Mar - April 2025}
+    \resumeItemListStart
+        \resumeItem{Created a full-featured ride-sharing application mimicking Uber, with real-time location tracking, driver-rider matching, and booking workflows using Socket.io for live updates.}
+        \resumeItem{Engineered scalable backend with Express.js for handling geolocation queries, payment integrations, and user profiles stored in MongoDB, focusing on security and performance.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+    {\titleItem{\href{https://github.com/damansaxena02/netflix-clone}{Netflix Clone}} $|$ \emph{ReactJS, NodeJS, ExpressJS, MongoDB, TMDB API}}{ Dec 2024}
+    \resumeItemListStart
+        \resumeItem{Crafted a pixel-perfect Netflix homepage replica using vanilla HTML5 and CSS3, incorporating dynamic styling for navigation headers, hero banners, and grid-based content cards to mirror authentic streaming UI aesthetics.}
+        \resumeItem{Optimized for full responsiveness across devices with CSS media queries and Flexbox/Grid layouts, ensuring seamless viewing experiences while maintaining lightweight, fast-loading performance for educational prototyping.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Certifications}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading{{\textbf{\href{https://certificates.simplicdn.net/share/8906007_92947831756888503173.pdf}{Introduction to Prompt Engineering with GitHub Copilot}}}, Microsoft \& Simplilearn.}{September 2025}
+      \resumeProjectHeading{{\textbf{\href{https://certificates.simplicdn.net/share/8907914_92947831756908233901.pdf}{Data Analytics with Generative AI}}}, Simplilearn.}{September 2025}
+      \resumeProjectHeading{{\textbf{\href{https://certificates.simplicdn.net/share/8905632_92947831756884035508.pdf}{Introduction to Generative AI}}}, Google Cloud \& Simplilearn.}{September 2025}
+    \resumeSubHeadingListEnd
+
+% -------------------------------------
+%----------TECHNICAL SKILLS------------
+% -------------------------------------
+\section{Education}
+ \resumeSubHeadingListStart
+  \resumeSubheading
+   {\textbf{Bachelor of Computer Applications}, Computer Science, \textit{Vikram University, Ujjain}}{} % Removed {4.75}
+   {}{2021 -- 2024}
+  \resumeSubheading
+   {\textbf{Senior Secondary Education}, PCM, \textit{Saraswati Vidhya Mandir}}{} % Removed {GPA: 3.75}
+   {}{2020-- 2021}
+ \resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+% -------------------------------------
+%----------PROJECTS--------------------
+% -------------------------------------
+%-------------------------------------------
+\end{document}
+
